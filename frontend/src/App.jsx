@@ -3,9 +3,11 @@ import { useState } from 'react'
 function App() {
   return (
     <>
-    <h1>
-      Hello beb
-    </h1>
+    <div className="flex items-center justify-center min-h-screen w-full bg-blue-100">
+      <h1 className='text-3xl font-bold text-blue-600'>
+        Still H
+      </h1>
+    </div>
     </>
   )
 }
